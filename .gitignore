@@ -1,0 +1,15 @@
+# Secret settings
+.env
+
+# Python virtual environment
+.venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# VS Code settings
+.vscode/
+
+# Log files
+*.log
