@@ -1,0 +1,434 @@
+{
+  "sprint_id": "Sprint 01 - AI Engineering Foundations",
+  "unique_label": "bootcamp-sprint-01",
+  "epic": {
+    "summary": "Sprint 01 - AI Engineering Foundations",
+    "sprint_goal": "Establish a professional AI engineering workstation, foundational Python capability, version-control discipline, and a first working portfolio application.",
+    "business_objective": "Create reusable foundations for the remaining 15 sprints.",
+    "deliverables": [
+      "Configured development environment",
+      "Professional GitHub presence",
+      "Python exercises",
+      "JSON and logging examples",
+      "Working CLI application",
+      "Portfolio documentation"
+    ],
+    "definition_of_done": [
+      "All 10 stories completed",
+      "Code pushed to GitHub",
+      "Evidence captured",
+      "CLI runs successfully",
+      "Review and retrospective completed"
+    ]
+  },
+  "stories": [
+    {
+      "summary": "Build Your AI Engineering Workstation",
+      "story_points": 5,
+      "priority": "High",
+      "labels": [
+        "sprint-01",
+        "setup",
+        "python",
+        "docker"
+      ],
+      "business_value": "Build practical capability relevant to an AI startup engineering role.",
+      "learning_objective": "Complete and demonstrate: Build Your AI Engineering Workstation.",
+      "tasks": [
+        "Install and verify Python 3.12 or later",
+        "Install and verify Visual Studio Code",
+        "Install and configure Git",
+        "Install and verify Docker Desktop",
+        "Configure PowerShell or Windows Terminal"
+      ],
+      "acceptance_criteria": [
+        "All five tasks are complete",
+        "The result works as intended",
+        "Evidence is stored in the repository",
+        "Problems and fixes are documented"
+      ],
+      "definition_of_done": [
+        "Work completed",
+        "README or notes updated",
+        "Evidence captured",
+        "Changes committed to GitHub"
+      ],
+      "evidence": [
+        "GitHub commit or pull request",
+        "Screenshot or terminal output",
+        "Short learning note"
+      ],
+      "reflection": [
+        "What did I learn?",
+        "What was difficult?",
+        "What will I improve next?"
+      ]
+    },
+    {
+      "summary": "Configure VS Code for AI Development",
+      "story_points": 3,
+      "priority": "Medium",
+      "labels": [
+        "sprint-01",
+        "vscode"
+      ],
+      "business_value": "Build practical capability relevant to an AI startup engineering role.",
+      "learning_objective": "Complete and demonstrate: Configure VS Code for AI Development.",
+      "tasks": [
+        "Install the official Python extension",
+        "Install the Docker extension",
+        "Install Markdown support",
+        "Install a REST API client extension",
+        "Configure formatting on save"
+      ],
+      "acceptance_criteria": [
+        "All five tasks are complete",
+        "The result works as intended",
+        "Evidence is stored in the repository",
+        "Problems and fixes are documented"
+      ],
+      "definition_of_done": [
+        "Work completed",
+        "README or notes updated",
+        "Evidence captured",
+        "Changes committed to GitHub"
+      ],
+      "evidence": [
+        "GitHub commit or pull request",
+        "Screenshot or terminal output",
+        "Short learning note"
+      ],
+      "reflection": [
+        "What did I learn?",
+        "What was difficult?",
+        "What will I improve next?"
+      ]
+    },
+    {
+      "summary": "Create a Professional GitHub Profile",
+      "story_points": 3,
+      "priority": "High",
+      "labels": [
+        "sprint-01",
+        "github",
+        "portfolio"
+      ],
+      "business_value": "Build practical capability relevant to an AI startup engineering role.",
+      "learning_objective": "Complete and demonstrate: Create a Professional GitHub Profile.",
+      "tasks": [
+        "Create or update the GitHub profile",
+        "Write a professional bio",
+        "Create a profile README",
+        "Create the ai-qep repository",
+        "Configure SSH authentication"
+      ],
+      "acceptance_criteria": [
+        "All five tasks are complete",
+        "The result works as intended",
+        "Evidence is stored in the repository",
+        "Problems and fixes are documented"
+      ],
+      "definition_of_done": [
+        "Work completed",
+        "README or notes updated",
+        "Evidence captured",
+        "Changes committed to GitHub"
+      ],
+      "evidence": [
+        "GitHub commit or pull request",
+        "Screenshot or terminal output",
+        "Short learning note"
+      ],
+      "reflection": [
+        "What did I learn?",
+        "What was difficult?",
+        "What will I improve next?"
+      ]
+    },
+    {
+      "summary": "Learn Git Fundamentals",
+      "story_points": 5,
+      "priority": "High",
+      "labels": [
+        "sprint-01",
+        "git"
+      ],
+      "business_value": "Build practical capability relevant to an AI startup engineering role.",
+      "learning_objective": "Complete and demonstrate: Learn Git Fundamentals.",
+      "tasks": [
+        "Clone the repository",
+        "Create and commit a change",
+        "Push the commit",
+        "Create a feature branch",
+        "Merge the feature branch"
+      ],
+      "acceptance_criteria": [
+        "All five tasks are complete",
+        "The result works as intended",
+        "Evidence is stored in the repository",
+        "Problems and fixes are documented"
+      ],
+      "definition_of_done": [
+        "Work completed",
+        "README or notes updated",
+        "Evidence captured",
+        "Changes committed to GitHub"
+      ],
+      "evidence": [
+        "GitHub commit or pull request",
+        "Screenshot or terminal output",
+        "Short learning note"
+      ],
+      "reflection": [
+        "What did I learn?",
+        "What was difficult?",
+        "What will I improve next?"
+      ]
+    },
+    {
+      "summary": "Master Python Fundamentals",
+      "story_points": 8,
+      "priority": "High",
+      "labels": [
+        "sprint-01",
+        "python"
+      ],
+      "business_value": "Build practical capability relevant to an AI startup engineering role.",
+      "learning_objective": "Complete and demonstrate: Master Python Fundamentals.",
+      "tasks": [
+        "Practise variables and data types",
+        "Write reusable functions",
+        "Use loops and conditions",
+        "Create a simple class",
+        "Organise code into modules"
+      ],
+      "acceptance_criteria": [
+        "All five tasks are complete",
+        "The result works as intended",
+        "Evidence is stored in the repository",
+        "Problems and fixes are documented"
+      ],
+      "definition_of_done": [
+        "Work completed",
+        "README or notes updated",
+        "Evidence captured",
+        "Changes committed to GitHub"
+      ],
+      "evidence": [
+        "GitHub commit or pull request",
+        "Screenshot or terminal output",
+        "Short learning note"
+      ],
+      "reflection": [
+        "What did I learn?",
+        "What was difficult?",
+        "What will I improve next?"
+      ]
+    },
+    {
+      "summary": "Set Up Python Virtual Environments",
+      "story_points": 3,
+      "priority": "High",
+      "labels": [
+        "sprint-01",
+        "python",
+        "dependencies"
+      ],
+      "business_value": "Build practical capability relevant to an AI startup engineering role.",
+      "learning_objective": "Complete and demonstrate: Set Up Python Virtual Environments.",
+      "tasks": [
+        "Create a .venv environment",
+        "Activate it in PowerShell",
+        "Install packages",
+        "Generate requirements.txt",
+        "Recreate the environment"
+      ],
+      "acceptance_criteria": [
+        "All five tasks are complete",
+        "The result works as intended",
+        "Evidence is stored in the repository",
+        "Problems and fixes are documented"
+      ],
+      "definition_of_done": [
+        "Work completed",
+        "README or notes updated",
+        "Evidence captured",
+        "Changes committed to GitHub"
+      ],
+      "evidence": [
+        "GitHub commit or pull request",
+        "Screenshot or terminal output",
+        "Short learning note"
+      ],
+      "reflection": [
+        "What did I learn?",
+        "What was difficult?",
+        "What will I improve next?"
+      ]
+    },
+    {
+      "summary": "Work with JSON in Python",
+      "story_points": 5,
+      "priority": "Medium",
+      "labels": [
+        "sprint-01",
+        "python",
+        "json"
+      ],
+      "business_value": "Build practical capability relevant to an AI startup engineering role.",
+      "learning_objective": "Complete and demonstrate: Work with JSON in Python.",
+      "tasks": [
+        "Read JSON from a file",
+        "Write Python data to JSON",
+        "Parse a JSON string",
+        "Modify nested JSON",
+        "Validate required fields"
+      ],
+      "acceptance_criteria": [
+        "All five tasks are complete",
+        "The result works as intended",
+        "Evidence is stored in the repository",
+        "Problems and fixes are documented"
+      ],
+      "definition_of_done": [
+        "Work completed",
+        "README or notes updated",
+        "Evidence captured",
+        "Changes committed to GitHub"
+      ],
+      "evidence": [
+        "GitHub commit or pull request",
+        "Screenshot or terminal output",
+        "Short learning note"
+      ],
+      "reflection": [
+        "What did I learn?",
+        "What was difficult?",
+        "What will I improve next?"
+      ]
+    },
+    {
+      "summary": "Implement Application Logging",
+      "story_points": 5,
+      "priority": "Medium",
+      "labels": [
+        "sprint-01",
+        "python",
+        "logging"
+      ],
+      "business_value": "Build practical capability relevant to an AI startup engineering role.",
+      "learning_objective": "Complete and demonstrate: Implement Application Logging.",
+      "tasks": [
+        "Configure logging",
+        "Use multiple log levels",
+        "Write logs to a file",
+        "Log exceptions",
+        "Configure rotating logs"
+      ],
+      "acceptance_criteria": [
+        "All five tasks are complete",
+        "The result works as intended",
+        "Evidence is stored in the repository",
+        "Problems and fixes are documented"
+      ],
+      "definition_of_done": [
+        "Work completed",
+        "README or notes updated",
+        "Evidence captured",
+        "Changes committed to GitHub"
+      ],
+      "evidence": [
+        "GitHub commit or pull request",
+        "Screenshot or terminal output",
+        "Short learning note"
+      ],
+      "reflection": [
+        "What did I learn?",
+        "What was difficult?",
+        "What will I improve next?"
+      ]
+    },
+    {
+      "summary": "Build Your First CLI Application",
+      "story_points": 8,
+      "priority": "High",
+      "labels": [
+        "sprint-01",
+        "python",
+        "cli"
+      ],
+      "business_value": "Build practical capability relevant to an AI startup engineering role.",
+      "learning_objective": "Complete and demonstrate: Build Your First CLI Application.",
+      "tasks": [
+        "Create a menu-driven CLI",
+        "Collect user input",
+        "Validate responses",
+        "Save results to JSON",
+        "Add operational logging"
+      ],
+      "acceptance_criteria": [
+        "All five tasks are complete",
+        "The result works as intended",
+        "Evidence is stored in the repository",
+        "Problems and fixes are documented"
+      ],
+      "definition_of_done": [
+        "Work completed",
+        "README or notes updated",
+        "Evidence captured",
+        "Changes committed to GitHub"
+      ],
+      "evidence": [
+        "GitHub commit or pull request",
+        "Screenshot or terminal output",
+        "Short learning note"
+      ],
+      "reflection": [
+        "What did I learn?",
+        "What was difficult?",
+        "What will I improve next?"
+      ]
+    },
+    {
+      "summary": "Document Your Sprint 1 Portfolio",
+      "story_points": 5,
+      "priority": "High",
+      "labels": [
+        "sprint-01",
+        "documentation",
+        "portfolio"
+      ],
+      "business_value": "Build practical capability relevant to an AI startup engineering role.",
+      "learning_objective": "Complete and demonstrate: Document Your Sprint 1 Portfolio.",
+      "tasks": [
+        "Update the README",
+        "Create an architecture diagram",
+        "Capture screenshots",
+        "Write a learning journal",
+        "Publish review and retrospective"
+      ],
+      "acceptance_criteria": [
+        "All five tasks are complete",
+        "The result works as intended",
+        "Evidence is stored in the repository",
+        "Problems and fixes are documented"
+      ],
+      "definition_of_done": [
+        "Work completed",
+        "README or notes updated",
+        "Evidence captured",
+        "Changes committed to GitHub"
+      ],
+      "evidence": [
+        "GitHub commit or pull request",
+        "Screenshot or terminal output",
+        "Short learning note"
+      ],
+      "reflection": [
+        "What did I learn?",
+        "What was difficult?",
+        "What will I improve next?"
+      ]
+    }
+  ]
+}
